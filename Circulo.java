@@ -19,7 +19,7 @@ public class Circulo implements Poligono,Serializable {
     public double getPerimetro(){
         return 2*Math.PI * radio;
     }
-    
+    h
 }
  
     
