@@ -12,11 +12,11 @@ public class Circulo implements Poligono,Serializable {
     this.radio=radio;
     }
     @Override
-    public double getArea(){
+    public double calcularArea(){
         return Math.PI * (radio*radio);
     }
     @Override
-    public double getPerimetro(){
+    public double calcularPerimetro(){
         return 2*Math.PI * radio;
     }
     

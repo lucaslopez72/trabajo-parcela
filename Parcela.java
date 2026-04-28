@@ -36,10 +36,10 @@ public class Parcela implements Serializable {
  * de todas las figuras de la parcela
  * @return área total de la parcela
 */
-    public double getAreaTotal() {
+    public double calcularAreaTotal() {
         double total = 0;
         for (Poligono figura : figuras) {
-            total = total + figura.getArea();
+            total = total + figura.calcularArea();
         }
         return total;
     }
@@ -48,10 +48,10 @@ public class Parcela implements Serializable {
  * de todas las figuras de la parcela
  * @return perímetro total de la parcela
  */
-    public double getPerimetroTotal() {
+    public double calcularPerimetroTotal() {
         double total = 0;
         for (Poligono figura : figuras) {
-            total = total + figura.getPerimetro();
+            total = total + figura.calcularPerimetro();
         }
         return total;
     }
@@ -64,8 +64,8 @@ public class Parcela implements Serializable {
         for (Poligono figura : figuras) {
             System.out.println("- " + figura);
         }
-        System.out.println("Area total: " + getAreaTotal());
-        System.out.println("Perimetro total: " + getPerimetroTotal());
+        System.out.println("Area total: " + calcularAreaTotal());
+        System.out.println("Perimetro total: " + calcularPerimetroTotal());
     }
     /**
      * Devuelve una representación de la parcela
